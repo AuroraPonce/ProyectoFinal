@@ -1,0 +1,94 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.4);
+backdrop-filter: blur(10px);
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+background:#00f5d4;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:black;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:white;
+}
+
+/* TARJETAS */
+
+.card{
+background:rgba(255,255,255,0.1);
+margin:30px;
+padding:25px;
+border-radius:15px;
+backdrop-filter: blur(15px);
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.02);
+}
+
+/* FASES */
+
+.fase{
+margin-top:15px;
+padding:10px;
+background:rgba(0,0,0,0.3);
+border-radius:10px;
+}
+
+/* LOGOS */
+
+.logos{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+}
+
+.logos img{
+width:90px;
+transition:0.3s;
+}
+
+.logos img:hover{
+transform:scale(1.2);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.4);
+margin-top:30px;
+}
